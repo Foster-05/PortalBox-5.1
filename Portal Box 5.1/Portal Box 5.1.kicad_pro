@@ -310,7 +310,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "V5.1.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -848,16 +848,16 @@
       {
         "filename": "Portal Box 5.1.kicad_sch",
         "name": "Portal Box 5.1",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "ba768599-a152-4e41-90f8-f7ba0e92f17c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C24,#PWR11,#PWR54",
     "variants": []
   },
   "sheets": [
     [
       "ba768599-a152-4e41-90f8-f7ba0e92f17c",
-      "Root"
+      "Portal Box 5.1"
     ]
   ],
   "text_variables": {},
