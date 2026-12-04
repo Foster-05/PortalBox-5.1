@@ -9551,12 +9551,6 @@
 		(uuid "059cb345-7f4b-47d8-ba5d-e40bbaae1ee9")
 	)
 	(junction
-		(at 213.36 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "082cefd6-ecdb-4685-a16d-bf846785db5c")
-	)
-	(junction
 		(at 208.28 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9693,6 +9687,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3cbc4102-be59-41c4-9cca-e527773ec066")
+	)
+	(junction
+		(at 213.36 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f866ddf-74a3-443f-a673-2218707cc55d")
 	)
 	(junction
 		(at 19.05 181.61)
@@ -10860,16 +10860,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 57.15) (xy 214.63 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43eb4614-631f-40b5-b09a-ba6d19c7f3f4")
-	)
-	(wire
-		(pts
 			(xy 31.75 227.33) (xy 36.83 227.33)
 		)
 		(stroke
@@ -11277,6 +11267,16 @@
 			(type default)
 		)
 		(uuid "6a939cb9-ec1d-4fde-a87a-ae31659722da")
+	)
+	(wire
+		(pts
+			(xy 213.36 57.15) (xy 214.63 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6adfe71d-99e0-4982-ba50-c12d78090018")
 	)
 	(wire
 		(pts
@@ -17634,6 +17634,84 @@
 			(project "Portal Box 5.1"
 				(path "/ba768599-a152-4e41-90f8-f7ba0e92f17c"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 213.36 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42b6a74b-cea3-494c-ac89-03fd6af3df63")
+		(property "Reference" "#PWR054"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 213.36 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 213.36 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c767815-04f9-4296-bf76-a4d71ced1c9a")
+		)
+		(instances
+			(project "Portal Box 5.1"
+				(path "/ba768599-a152-4e41-90f8-f7ba0e92f17c"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -26044,83 +26122,6 @@
 			(project "Portal Box 5.1"
 				(path "/ba768599-a152-4e41-90f8-f7ba0e92f17c"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 213.36 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e96dd20b-dfbe-4772-ba70-cac544846682")
-		(property "Reference" "#PWR011"
-			(at 213.36 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 216.916 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 213.36 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 213.36 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "305c73ca-54a3-4ba8-872a-341419ec7e67")
-		)
-		(instances
-			(project "Portal Box 5.1"
-				(path "/ba768599-a152-4e41-90f8-f7ba0e92f17c"
-					(reference "#PWR011")
 					(unit 1)
 				)
 			)

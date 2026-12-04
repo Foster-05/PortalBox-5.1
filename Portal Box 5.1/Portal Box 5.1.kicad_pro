@@ -78,59 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "solder_mask_bridge|159000000|71300000|29218998-036a-4160-b45f-0853346d13ea|5fe07acc-af0e-450e-83a4-f5ef1f4c01fa",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|71800000|1daf0de7-c524-45a1-b0ae-2393e169fe20|29218998-036a-4160-b45f-0853346d13ea",
-          ""
-        ],
-        [
           "solder_mask_bridge|159000000|72300000|645136b8-d8c9-4cdc-9806-5604bff0c0bb|1daf0de7-c524-45a1-b0ae-2393e169fe20",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|72800000|efcd4e4a-7b04-4535-9a47-06e84572d58a|645136b8-d8c9-4cdc-9806-5604bff0c0bb",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|73300000|fd294790-c65e-48fb-b84d-dda1a1e51e68|efcd4e4a-7b04-4535-9a47-06e84572d58a",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|73800000|50e58df5-0bbb-4f25-8f6b-3c3654b275fc|fd294790-c65e-48fb-b84d-dda1a1e51e68",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|74300000|61e0e8d5-29a2-4ae0-94c2-cde4361cb59b|50e58df5-0bbb-4f25-8f6b-3c3654b275fc",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|74800000|1521f3ad-4751-4b30-a422-80433fb290de|61e0e8d5-29a2-4ae0-94c2-cde4361cb59b",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|75300000|180e9ce2-051a-4ad8-bd6d-c98f80b305c1|1521f3ad-4751-4b30-a422-80433fb290de",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|75800000|7237a591-5a34-4361-aec6-5a0bc4cc763e|180e9ce2-051a-4ad8-bd6d-c98f80b305c1",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|76300000|8e2c0dc0-69b5-492b-bef0-ace96b3b9387|7237a591-5a34-4361-aec6-5a0bc4cc763e",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|76800000|92def5c2-19c4-40cd-80b8-4a8baa97cec2|8e2c0dc0-69b5-492b-bef0-ace96b3b9387",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|77300000|ef9c0edb-0b3c-4f1a-8cb4-1ee8fcae88d7|92def5c2-19c4-40cd-80b8-4a8baa97cec2",
-          ""
-        ],
-        [
-          "solder_mask_bridge|159000000|77800000|441ae6f9-eee2-4d78-8712-4fea024af9c7|ef9c0edb-0b3c-4f1a-8cb4-1ee8fcae88d7",
           ""
         ]
       ],
